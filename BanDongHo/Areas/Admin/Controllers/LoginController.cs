@@ -20,6 +20,7 @@ namespace BanDongHo.Areas.Admin.Controllers
 
 
         [HttpPost]
+        //
         public ActionResult Login(LoginViewModel loginViewModel )
         {
             ViewBag.ErrorMessage = "";
